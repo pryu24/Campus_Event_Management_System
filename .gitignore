@@ -1,0 +1,21 @@
+# FILE 12: .gitignore (Optional - for GitHub)
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# Streamlit
+.streamlit/
+
+# IDE
+.vscode/
+.idea/
+
+# Database credentials (IMPORTANT!)
+config.py
+*.env
